@@ -1,14 +1,3 @@
-/* =====================================================
-   Tech Store - Main JavaScript
-   Only vanilla JS. No frameworks/libraries used.
-   ===================================================== */
-
-/* -----------------------------------------------------
-   1. DARK MODE TOGGLE
-   Adds/removes "dark-mode" class on <body>.
-   Saves the choice in localStorage so it's remembered
-   the next time the user opens any page of the site.
------------------------------------------------------ */
 const darkModeToggle = document.getElementById("darkModeToggle");
 const darkModeIcon = document.getElementById("darkModeIcon");
 
@@ -48,11 +37,8 @@ if (darkModeToggle) {
   });
 }
 
-/* -----------------------------------------------------
-   2. SCROLL TO TOP BUTTON
-   Shows the button after scrolling down 300px,
-   and scrolls smoothly back to top when clicked.
------------------------------------------------------ */
+// 2. SCROLL TO TOP BUTTON
+
 const scrollTopBtn = document.getElementById("scrollTopBtn");
 
 if (scrollTopBtn) {
@@ -69,10 +55,8 @@ if (scrollTopBtn) {
   });
 }
 
-/* -----------------------------------------------------
-   3. PRODUCTS PAGE: SEARCH + CATEGORY FILTER
-   Runs only on products.html (checks elements exist first)
------------------------------------------------------ */
+//  3. PRODUCTS PAGE: SEARCH + CATEGORY FILTER
+
 const searchInput = document.getElementById("searchInput");
 const filterButtons = document.querySelectorAll(".filter-btn");
 const productItems = document.querySelectorAll(".product-item");
@@ -131,11 +115,9 @@ if (filterButtons.length > 0) {
   });
 }
 
-/* -----------------------------------------------------
-   4. CONTACT PAGE: FORM VALIDATION
-   Uses Bootstrap's validation styling (.was-validated)
-   plus a simple check for each required field.
------------------------------------------------------ */
+
+  //  4. CONTACT PAGE: FORM VALIDATION
+
 const contactForm = document.getElementById("contactForm");
 const formSuccessMsg = document.getElementById("formSuccessMsg");
 
