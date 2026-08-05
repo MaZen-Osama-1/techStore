@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Home</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!--NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="index.html">MaZen<span>Store</span></a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto text-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Dark Mode Toggle Button -->
+          <button id="darkModeToggle" type="button" title="Toggle dark mode">
+            <i id="darkModeIcon" class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION  -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h1>Latest Tech, <br />Best Prices.</h1>
+            <p>
+              Discover the newest laptops, phones, and accessories from top
+              brands. Quality products, fast delivery, and prices that make
+              sense.
+            </p>
+            <a href="products.html" class="btn btn-primary btn-lg mt-2"
+              >Shop Now</a
+            >
+          </div>
+          <div class="col-lg-6">
+            <img
+              src="images/hero_section.jpg"
+              alt="Laptop and tech workspace"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  FEATURED CATEGORIES -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Shop by Category</h2>
+          <p class="section-subtitle">Find exactly what you're looking for</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card category-card">
+              <img
+                src="images/FEATURED CATEGORIES_1.jpg"
+                alt="Laptops category"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Laptops</h5>
+                <a
+                  href="products.html"
+                  class="btn btn-outline-primary btn-sm mt-2"
+                  >Browse Laptops</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card category-card">
+              <img
+                src="images/FEATURED CATEGORIES_2.jpg"
+                alt="Phones category"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Phones</h5>
+                <a
+                  href="products.html"
+                  class="btn btn-outline-primary btn-sm mt-2"
+                  >Browse Phones</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="card category-card">
+              <img
+                src="images/FEATURED CATEGORIES_3.jpg"
+                alt="Accessories category"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Accessories</h5>
+                <a
+                  href="products.html"
+                  class="btn btn-outline-primary btn-sm mt-2"
+                  >Browse Accessories</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  FEATURED PRODUCTS  -->
+    <section class="py-5 bg-light">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Featured Products</h2>
+          <p class="section-subtitle">Hand-picked items just for you</p>
+        </div>
+
+        <div class="row g-4">
+          <!-- Product 1 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card product-card">
+              <img
+                src="images/FEATURED CATEGORIES_1.jpg"
+                alt="ProBook Laptop 15"
+              />
+              <div class="card-body">
+                <span class="product-category">Laptops</span>
+                <h5 class="card-title">ProBook Laptop 15"</h5>
+                <p class="product-price">$899.00</p>
+                <a href="products.html" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card product-card">
+              <img src="images/NovaPhone X12.jpg" alt="NovaPhone X12" />
+              <div class="card-body">
+                <span class="product-category">Phones</span>
+                <h5 class="card-title">NovaPhone X12</h5>
+                <p class="product-price">$699.00</p>
+                <a href="products.html" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card product-card">
+              <img
+                src="images/PulseFit Smartwatch.jpg"
+                alt="PulseFit Smartwatch"
+              />
+              <div class="card-body">
+                <span class="product-category">Accessories</span>
+                <h5 class="card-title">PulseFit Smartwatch</h5>
+                <p class="product-price">$149.00</p>
+                <a href="products.html" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card product-card">
+              <img
+                src="images/SoundMax Headphones.jpg"
+                alt="SoundMax Headphones"
+              />
+              <div class="card-body">
+                <span class="product-category">Accessories</span>
+                <h5 class="card-title">SoundMax Headphones</h5>
+                <p class="product-price">$129.00</p>
+                <a href="products.html" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card product-card">
+              <img
+                src="images/UltraSlim Laptop 14.jpg"
+                alt="UltraSlim Laptop 14"
+              />
+              <div class="card-body">
+                <span class="product-category">Laptops</span>
+                <h5 class="card-title">UltraSlim Laptop 14"</h5>
+                <p class="product-price">$1,099.00</p>
+                <a href="products.html" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="col-md-6 col-lg-4">
+            <div class="card product-card">
+              <img src="images/MechType Keyboard.jpg" alt="MechType Keyboard" />
+              <div class="card-body">
+                <span class="product-category">Accessories</span>
+                <h5 class="card-title">MechType Keyboard</h5>
+                <p class="product-price">$79.00</p>
+                <a href="products.html" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US  -->
+    <section class="py-5">
+      <div class="container">
+        <div class="text-center">
+          <h2 class="section-title">Why Choose Us</h2>
+          <p class="section-subtitle">
+            We make buying tech simple, safe, and fast
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-3 col-6">
+            <div class="feature-box">
+              <div class="feature-icon"><i class="fa-solid fa-truck"></i></div>
+              <h6>Fast Delivery</h6>
+              <p class="text-muted small">
+                Get your order in 2-4 business days
+              </p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <h6>Secure Payment</h6>
+              <p class="text-muted small">Your data is always protected</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <h6>24/7 Support</h6>
+              <p class="text-muted small">We're here whenever you need us</p>
+            </div>
+          </div>
+
+          <div class="col-md-3 col-6">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="fa-solid fa-rotate-right"></i>
+              </div>
+              <h6>Easy Returns</h6>
+              <p class="text-muted small">30-day hassle-free return policy</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  FOOTER  -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5>TechStore</h5>
+            <p class="small">
+              Your trusted shop for the latest laptops, phones, and accessories
+              at honest prices.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h5>Follow Us</h5>
+            <a href="#" class="me-3"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="me-3"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="me-3"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2026 TechStore. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll To Top Button -->
+    <button id="scrollTopBtn" title="Go to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="js/all.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Products</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand" href="index.html">MaZen<span>Store</span></a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+          aria-controls="navMenu"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto text-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="products.html">Products</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">Contact</a>
+            </li>
+          </ul>
+
+          <!-- Dark Mode Toggle Button -->
+          <button id="darkModeToggle" type="button" title="Toggle dark mode">
+            <i id="darkModeIcon" class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <section class="hero-section py-4">
+      <div class="container text-center">
+        <h1 class="fs-2">Our Products</h1>
+        <p class="mb-0">Browse our full collection of tech products</p>
+      </div>
+    </section>
+
+    <!--  SEARCH + FILTER  -->
+    <section class="py-4 bg-light">
+      <div class="container">
+        <div class="row g-3 align-items-center justify-content-between">
+          <div class="col-md-5">
+            <input
+              type="text"
+              id="searchInput"
+              class="form-control"
+              placeholder="Search products..."
+            />
+          </div>
+          <div class="col-md-7 text-md-end">
+            <button
+              class="btn btn-outline-primary filter-btn active"
+              data-filter="all"
+            >
+              All
+            </button>
+
+            <button
+              class="btn btn-outline-primary filter-btn"
+              data-filter="laptops"
+            >
+              Laptops
+            </button>
+            
+            <button
+              class="btn btn-outline-primary filter-btn"
+              data-filter="phones"
+            >
+              Phones
+            </button>
+            <button
+              class="btn btn-outline-primary filter-btn"
+              data-filter="accessories"
+            >
+              Accessories
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PRODUCTS GRID ===================== -->
+    <section class="py-5">
+      <div class="container">
+        <div class="row g-4" id="productGrid">
+          <!-- 1 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="laptops"
+            data-name="probook laptop 15"
+          >
+            <div class="card product-card">
+              <img
+                src="images/FEATURED CATEGORIES_1.jpg"
+                alt="ProBook Laptop 15"
+              />
+              <div class="card-body">
+                <span class="product-category">Laptops</span>
+                <h5 class="card-title">ProBook Laptop 15"</h5>
+                <p class="product-price">$899.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 2 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="laptops"
+            data-name="ultraslim laptop 14"
+          >
+            <div class="card product-card">
+              <img
+                src="images/UltraSlim Laptop 14.jpg"
+                alt="UltraSlim Laptop 14"
+              />
+              <div class="card-body">
+                <span class="product-category">Laptops</span>
+                <h5 class="card-title">UltraSlim Laptop 14"</h5>
+                <p class="product-price">$1,099.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="laptops"
+            data-name="coder laptop 13"
+          >
+            <div class="card product-card">
+              <img
+                src="images/Coder Laptop 13.jpg"
+                alt="Coder Laptop 13"
+              />
+              <div class="card-body">
+                <span class="product-category">Laptops</span>
+                <h5 class="card-title">Coder Laptop 13"</h5>
+                <p class="product-price">$799.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="laptops"
+            data-name="gamer laptop g5"
+          >
+            <div class="card product-card">
+              <img
+                src="images/Gamer Laptop G5.jpg"
+                alt="Gamer Laptop G5"
+              />
+              <div class="card-body">
+                <span class="product-category">Laptops</span>
+                <h5 class="card-title">Gamer Laptop G5</h5>
+                <p class="product-price">$1,349.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 5 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="phones"
+            data-name="novaphone x12"
+          >
+            <div class="card product-card">
+              <img
+                src="images/NovaPhone X12.jpg"
+                alt="NovaPhone X12"
+              />
+              <div class="card-body">
+                <span class="product-category">Phones</span>
+                <h5 class="card-title">NovaPhone X12</h5>
+                <p class="product-price">$699.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 6 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="phones"
+            data-name="zenith phone s"
+          >
+            <div class="card product-card">
+              <img
+                src="images/Zenith Phone S.jpg"
+                alt="Zenith Phone S"
+              />
+              <div class="card-body">
+                <span class="product-category">Phones</span>
+                <h5 class="card-title">Zenith Phone S</h5>
+                <p class="product-price">$549.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 7 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="phones"
+            data-name="pulse phone mini"
+          >
+            <div class="card product-card">
+              <img
+                src="images/Pulse Phone Mini.jpg"
+                alt="Pulse Phone Mini"
+              />
+              <div class="card-body">
+                <span class="product-category">Phones</span>
+                <h5 class="card-title">Pulse Phone Mini</h5>
+                <p class="product-price">$399.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 8 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="phones"
+            data-name="orbit phone pro"
+          >
+            <div class="card product-card">
+              <img
+                src="images/Orbit Phone Pro.jpg"
+                alt="Orbit Phone Pro"
+              />
+              <div class="card-body">
+                <span class="product-category">Phones</span>
+                <h5 class="card-title">Orbit Phone Pro</h5>
+                <p class="product-price">$899.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 9 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="accessories"
+            data-name="pulsefit smartwatch"
+          >
+            <div class="card product-card">
+              <img
+                src="images/PulseFit Smartwatch.jpg"
+                alt="PulseFit Smartwatch"
+              />
+              <div class="card-body">
+                <span class="product-category">Accessories</span>
+                <h5 class="card-title">PulseFit Smartwatch</h5>
+                <p class="product-price">$149.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 10 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="accessories"
+            data-name="soundmax headphones"
+          >
+            <div class="card product-card">
+              <img
+                src="images/SoundMax Headphones.jpg"
+                alt="SoundMax Headphones"
+              />
+              <div class="card-body">
+                <span class="product-category">Accessories</span>
+                <h5 class="card-title">SoundMax Headphones</h5>
+                <p class="product-price">$129.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 11 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="accessories"
+            data-name="mechtype keyboard"
+          >
+            <div class="card product-card">
+              <img
+                src="images/MechType Keyboard.jpg"
+                alt="MechType Keyboard"
+              />
+              <div class="card-body">
+                <span class="product-category">Accessories</span>
+                <h5 class="card-title">MechType Keyboard</h5>
+                <p class="product-price">$79.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- 12 -->
+          <div
+            class="col-sm-6 col-lg-4 product-item"
+            data-category="accessories"
+            data-name="glide wireless mouse"
+          >
+            <div class="card product-card">
+              <img
+                src="images/Glide Wireless Mouse.jpg"
+                alt="Glide Wireless Mouse"
+              />
+              <div class="card-body">
+                <span class="product-category">Accessories</span>
+                <h5 class="card-title">Glide Wireless Mouse</h5>
+                <p class="product-price">$49.00</p>
+                <a href="#" class="btn btn-primary btn-sm mt-auto"
+                  >View Details</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Shown when search/filter returns nothing -->
+        <div id="noResultsMsg">
+          <i class="fa-solid fa-magnifying-glass fs-1"></i>
+          <p class="mt-2">No products match your search.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <h5>TechStore</h5>
+            <p class="small">
+              Your trusted shop for the latest laptops, phones, and accessories
+              at honest prices.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h5>Quick Links</h5>
+            <ul class="list-unstyled">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-md-4">
+            <h5>Follow Us</h5>
+            <a href="#" class="me-3"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="me-3"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="me-3"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2026 TechStore. All rights reserved.
+        </div>
+      </div>
+    </footer>
+
+    <button id="scrollTopBtn" title="Go to top">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
